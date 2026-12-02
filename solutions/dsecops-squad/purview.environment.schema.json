@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private Microsoft Purview environment context (never credentials)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "tenantId", "cloud", "organization", "dataResidency", "licenses", "policyOwners", "approvalRequired", "notes"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "tenantId": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$" }
+      ]
+    },
+    "cloud": { "enum": ["commercial", "gcc", "gcc-high", "dod", "china"] },
+    "organization": { "type": "string" },
+    "dataResidency": { "type": "array", "items": { "type": "string", "pattern": "\\S" } },
+    "licenses": { "type": "array", "items": { "type": "string", "pattern": "\\S" } },
+    "policyOwners": { "type": "array", "items": { "type": "string", "pattern": "\\S" } },
+    "approvalRequired": { "const": true },
+    "notes": { "type": "string" }
+  }
+}

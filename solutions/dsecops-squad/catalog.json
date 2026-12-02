@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "personas": [
+    {
+      "id": "dspm",
+      "name": "Data Security Posture Management",
+      "description": "Baseline unified Purview DSPM posture and AI exposure with evidence-linked risks and human-approved remediation.",
+      "agent": "purview-dspm",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "dspm-posture-baseline", "dspm-ai-exposure-review"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/data-security-posture-management-learn-about", "https://learn.microsoft.com/en-us/purview/data-security-posture-management-permissions", "https://learn.microsoft.com/en-us/purview/dspm-for-ai"]
+    },
+    {
+      "id": "information-protection",
+      "name": "Information Protection",
+      "description": "Design classification and sensitivity labels, separate protection from publication, and validate scoped client pilots.",
+      "agent": "purview-information-protection",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "ip-label-taxonomy", "ip-label-pilot"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/information-protection", "https://learn.microsoft.com/en-us/purview/get-started-with-sensitivity-labels"]
+    },
+    {
+      "id": "dlp",
+      "name": "Data Loss Prevention",
+      "description": "Evaluate workload-specific DLP simulation and Endpoint DLP readiness before a separately approved enforcement decision.",
+      "agent": "purview-dlp",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "dlp-simulation-pilot", "dlp-endpoint-readiness"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/dlp-learn-about-dlp", "https://learn.microsoft.com/en-us/purview/dlp-simulation-mode-learn", "https://learn.microsoft.com/en-us/purview/endpoint-dlp-getting-started"]
+    },
+    {
+      "id": "insider-risk",
+      "name": "Insider Risk Management",
+      "description": "Build privacy-led insider-risk programs and pseudonymized triage with corroboration and HR, legal, and human-review gates.",
+      "agent": "purview-insider-risk",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "irm-program-design", "irm-pseudonymized-triage"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/insider-risk-management", "https://learn.microsoft.com/en-us/purview/insider-risk-management-configure"]
+    },
+    {
+      "id": "investigations",
+      "name": "Data Security Investigations",
+      "description": "Scope incident data analysis, authorize storage and DSI compute, and validate AI-assisted findings against source evidence.",
+      "agent": "purview-investigations",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "dsi-investigation-scope", "dsi-analysis-validation"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/data-security-investigations", "https://learn.microsoft.com/en-us/purview/data-security-investigations-get-started", "https://learn.microsoft.com/en-us/purview/data-security-investigations-billing"]
+    },
+    {
+      "id": "security-copilot",
+      "name": "Security Copilot in Microsoft Purview",
+      "description": "Verify separate Security Copilot entitlement, capacity, and source access and evaluate human-supervised source-grounded promptbooks.",
+      "agent": "purview-security-copilot",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "security-copilot-readiness", "security-copilot-source-verification"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/copilot-in-purview-overview", "https://learn.microsoft.com/en-us/copilot/security/authentication", "https://learn.microsoft.com/en-us/copilot/security/security-copilot-inclusion", "https://learn.microsoft.com/en-us/copilot/security/privacy-data-security"]
+    },
+    {
+      "id": "communication-compliance",
+      "name": "Communication Compliance",
+      "description": "Calibrate scoped communication policies and support contextual human review, second review, and organizational reconsideration.",
+      "agent": "purview-communication-compliance",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "cc-policy-calibration", "cc-review-appeal"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/communication-compliance", "https://learn.microsoft.com/en-us/purview/communication-compliance-configure"]
+    },
+    {
+      "id": "compliance-manager",
+      "name": "Compliance Manager",
+      "description": "Scope assessments and map shared control responsibilities to fresh evidence and reproducible tests without certification claims.",
+      "agent": "purview-compliance-manager",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "compliance-assessment-scope", "compliance-evidence-mapping"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/compliance-manager", "https://learn.microsoft.com/en-us/purview/compliance-manager-setup"]
+    },
+    {
+      "id": "lifecycle-records",
+      "name": "Data Lifecycle Management and Records Management",
+      "description": "Design approved retention schedules and review records disposition with hold checks and irreversible-action safeguards.",
+      "agent": "purview-lifecycle-records",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "lifecycle-retention-design", "records-disposition-review"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/data-lifecycle-management", "https://learn.microsoft.com/en-us/purview/records-management", "https://learn.microsoft.com/en-us/purview/retention", "https://learn.microsoft.com/en-us/purview/retention-preservation-lock"]
+    },
+    {
+      "id": "ediscovery",
+      "name": "eDiscovery",
+      "description": "Support counsel-directed modern case, hold, search, review, export, and custody workflows with explicit legal approvals.",
+      "agent": "purview-ediscovery",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "ediscovery-case-hold", "ediscovery-search-export"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/edisc", "https://learn.microsoft.com/en-us/purview/edisc-permissions"]
+    },
+    {
+      "id": "audit",
+      "name": "Audit",
+      "description": "Validate event coverage and reconstruct source-linked UTC timelines with licensing, latency, retention, and completeness limits.",
+      "agent": "purview-audit",
+      "skills": ["purview-context", "purview-onboarding", "purview-change-control", "purview-evidence-handling", "audit-coverage-validation", "audit-timeline-reconstruction"],
+      "sources": ["https://learn.microsoft.com/en-us/purview/audit-solutions-overview", "https://learn.microsoft.com/en-us/purview/audit-get-started"]
+    },
+    {
+      "id": "full-purview",
+      "name": "Full Purview Squad",
+      "description": "Coordinate all eleven Purview solutions through local specialists, shared safety workflows, and evidence-backed human decisions.",
+      "agent": "dsecops-squad",
+      "skills": [
+        "purview-context",
+        "purview-onboarding",
+        "purview-change-control",
+        "purview-evidence-handling",
+        "dspm-posture-baseline",
+        "dspm-ai-exposure-review",
+        "ip-label-taxonomy",
+        "ip-label-pilot",
+        "dlp-simulation-pilot",
+        "dlp-endpoint-readiness",
+        "irm-program-design",
+        "irm-pseudonymized-triage",
+        "dsi-investigation-scope",
+        "dsi-analysis-validation",
+        "security-copilot-readiness",
+        "security-copilot-source-verification",
+        "cc-policy-calibration",
+        "cc-review-appeal",
+        "compliance-assessment-scope",
+        "compliance-evidence-mapping",
+        "lifecycle-retention-design",
+        "records-disposition-review",
+        "ediscovery-case-hold",
+        "ediscovery-search-export",
+        "audit-coverage-validation",
+        "audit-timeline-reconstruction"
+      ],
+      "sources": ["https://learn.microsoft.com/en-us/purview/", "https://learn.microsoft.com/en-us/purview/purview-permissions", "https://learn.microsoft.com/en-us/purview/copilot-in-purview-overview"]
+    }
+  ],
+  "skills": [
+    {
+      "id": "purview-context",
+      "name": "Purview working context",
+      "description": "Verify active persona, private environment, tenant and cloud scope, authority, and offline boundaries.",
+      "path": ".github/skills/purview-context/SKILL.md"
+    },
+    {
+      "id": "purview-onboarding",
+      "name": "Purview safe onboarding",
+      "description": "Prepare licensing, least-privilege access, and read-only readiness without activating services.",
+      "path": ".github/skills/purview-onboarding/SKILL.md"
+    },
+    {
+      "id": "purview-change-control",
+      "name": "Purview change control",
+      "description": "Define explicit approvals, bounded scope, cost and privacy gates, validation, and recovery limits.",
+      "path": ".github/skills/purview-change-control/SKILL.md"
+    },
+    {
+      "id": "purview-evidence-handling",
+      "name": "Purview evidence handling",
+      "description": "Minimize and pseudonymize evidence while preserving provenance, custody, access, and processing boundaries.",
+      "path": ".github/skills/purview-evidence-handling/SKILL.md"
+    },
+    {
+      "id": "dspm-posture-baseline",
+      "name": "DSPM posture baseline",
+      "description": "Build a coverage-aware posture baseline and prioritized risk register without activating recommendations.",
+      "path": ".github/skills/dspm-posture-baseline/SKILL.md"
+    },
+    {
+      "id": "dspm-ai-exposure-review",
+      "name": "DSPM AI exposure review",
+      "description": "Review observed AI exposure and oversharing hypotheses across the verified DSPM experience.",
+      "path": ".github/skills/dspm-ai-exposure-review/SKILL.md"
+    },
+    {
+      "id": "ip-label-taxonomy",
+      "name": "Sensitivity label taxonomy",
+      "description": "Separate classification, labels, protection, and publication in an owner-reviewed taxonomy design.",
+      "path": ".github/skills/ip-label-taxonomy/SKILL.md"
+    },
+    {
+      "id": "ip-label-pilot",
+      "name": "Sensitivity label pilot",
+      "description": "Evaluate publication, client behavior, recipient rights, collaboration, and recovery with synthetic fixtures.",
+      "path": ".github/skills/ip-label-pilot/SKILL.md"
+    },
+    {
+      "id": "dlp-simulation-pilot",
+      "name": "DLP simulation pilot",
+      "description": "Evaluate workload-specific synthetic cases and business impact before a separate enforcement decision.",
+      "path": ".github/skills/dlp-simulation-pilot/SKILL.md"
+    },
+    {
+      "id": "dlp-endpoint-readiness",
+      "name": "Endpoint DLP readiness",
+      "description": "Check supported devices, users, browsers, connectivity, targeting, and activity paths before a scoped pilot.",
+      "path": ".github/skills/dlp-endpoint-readiness/SKILL.md"
+    },
+    {
+      "id": "irm-program-design",
+      "name": "Insider risk program design",
+      "description": "Design privacy-led indicators, separated duties, pseudonymization, and HR and legal governance.",
+      "path": ".github/skills/irm-program-design/SKILL.md"
+    },
+    {
+      "id": "irm-pseudonymized-triage",
+      "name": "Pseudonymized insider risk triage",
+      "description": "Corroborate activity signals, test benign explanations, and route human-reviewed escalation.",
+      "path": ".github/skills/irm-pseudonymized-triage/SKILL.md"
+    },
+    {
+      "id": "dsi-investigation-scope",
+      "name": "DSI scope and cost authorization",
+      "description": "Authorize exact incident content, storage, compute, geography, and monitoring before processing.",
+      "path": ".github/skills/dsi-investigation-scope/SKILL.md"
+    },
+    {
+      "id": "dsi-analysis-validation",
+      "name": "DSI analysis validation",
+      "description": "Verify AI-assisted content-risk findings against source evidence while controlling usage and scope.",
+      "path": ".github/skills/dsi-analysis-validation/SKILL.md"
+    },
+    {
+      "id": "security-copilot-readiness",
+      "name": "Security Copilot readiness",
+      "description": "Verify separate entitlement, capacity, platform and source permissions, privacy, and scenario availability.",
+      "path": ".github/skills/security-copilot-readiness/SKILL.md"
+    },
+    {
+      "id": "security-copilot-source-verification",
+      "name": "Security Copilot source verification",
+      "description": "Evaluate promptbooks through source-level human checks, negative controls, and a claim ledger.",
+      "path": ".github/skills/security-copilot-source-verification/SKILL.md"
+    },
+    {
+      "id": "cc-policy-calibration",
+      "name": "Communication Compliance policy calibration",
+      "description": "Calibrate supported channels, classifiers, and languages for scoped contextual human review.",
+      "path": ".github/skills/cc-policy-calibration/SKILL.md"
+    },
+    {
+      "id": "cc-review-appeal",
+      "name": "Communication Compliance review and appeal",
+      "description": "Support pseudonymous review, independent reconsideration, corrections, and authorized human decisions.",
+      "path": ".github/skills/cc-review-appeal/SKILL.md"
+    },
+    {
+      "id": "compliance-assessment-scope",
+      "name": "Compliance assessment scope",
+      "description": "Define assessment boundaries, applicability, framework versions, responsibilities, and entitlement checks.",
+      "path": ".github/skills/compliance-assessment-scope/SKILL.md"
+    },
+    {
+      "id": "compliance-evidence-mapping",
+      "name": "Compliance control evidence mapping",
+      "description": "Test improvement-action claims with fresh scoped evidence, sampling, exceptions, and human approval.",
+      "path": ".github/skills/compliance-evidence-mapping/SKILL.md"
+    },
+    {
+      "id": "lifecycle-retention-design",
+      "name": "Lifecycle retention design",
+      "description": "Translate approved schedules into workload-aware policies and labels with hold and irreversibility checks.",
+      "path": ".github/skills/lifecycle-retention-design/SKILL.md"
+    },
+    {
+      "id": "records-disposition-review",
+      "name": "Records disposition review",
+      "description": "Verify eligibility, legal clearance, reviewer authority, exact batch approval, and disposition proof.",
+      "path": ".github/skills/records-disposition-review/SKILL.md"
+    },
+    {
+      "id": "ediscovery-case-hold",
+      "name": "eDiscovery case and hold",
+      "description": "Prepare counsel-directed modern cases and verified preservation with separate release authorization.",
+      "path": ".github/skills/ediscovery-case-hold/SKILL.md"
+    },
+    {
+      "id": "ediscovery-search-export",
+      "name": "eDiscovery search and export",
+      "description": "Version searches, review scope, export approvals, manifests, custody, and completeness limitations.",
+      "path": ".github/skills/ediscovery-search-export/SKILL.md"
+    },
+    {
+      "id": "audit-coverage-validation",
+      "name": "Audit coverage validation",
+      "description": "Test documented event paths, licensing, audit settings, latency, retention, and retrieval completeness.",
+      "path": ".github/skills/audit-coverage-validation/SKILL.md"
+    },
+    {
+      "id": "audit-timeline-reconstruction",
+      "name": "Audit timeline reconstruction",
+      "description": "Build source-linked UTC activity timelines with provenance, actor distinctions, and uncertainty.",
+      "path": ".github/skills/audit-timeline-reconstruction/SKILL.md"
+    }
+  ],
+  "templates": [
+    {
+      "id": "dspm-risk-register",
+      "name": "DSPM risk register",
+      "description": "Coverage-aware posture baseline, synthetic risk examples, local scoring rubric, and treatment approval gates.",
+      "path": "templates/dspm/risk-register.md",
+      "solution": "dspm"
+    },
+    {
+      "id": "ip-label-taxonomy",
+      "name": "Sensitivity label taxonomy design",
+      "description": "Safe synthetic label examples with distinct classification, protection, publication, and approval decisions.",
+      "path": "templates/information-protection/label-taxonomy.json",
+      "solution": "information-protection"
+    },
+    {
+      "id": "ip-label-pilot-acceptance",
+      "name": "Sensitivity label pilot acceptance",
+      "description": "Client, audience, protection, external access, accessibility, and recovery test matrix.",
+      "path": "templates/information-protection/label-pilot-acceptance.md",
+      "solution": "information-protection"
+    },
+    {
+      "id": "dlp-simulation-acceptance",
+      "name": "DLP simulation acceptance plan",
+      "description": "Synthetic match and exclusion cases, local quality targets, workload limits, and a separate enforcement gate.",
+      "path": "templates/dlp/simulation-acceptance-plan.md",
+      "solution": "dlp"
+    },
+    {
+      "id": "irm-triage-record",
+      "name": "Pseudonymized insider risk triage",
+      "description": "Privacy-led signal and alternative-explanation ledger with reveal and escalation approvals.",
+      "path": "templates/insider-risk/pseudonymized-triage.md",
+      "solution": "insider-risk"
+    },
+    {
+      "id": "dsi-scope-cost-authorization",
+      "name": "DSI scope and cost authorization",
+      "description": "Incident source manifest, preservation review, storage and compute approval, geography, and analysis validation.",
+      "path": "templates/investigations/scope-and-cost-authorization.md",
+      "solution": "investigations"
+    },
+    {
+      "id": "security-copilot-promptbook",
+      "name": "Security Copilot verification promptbook",
+      "description": "Human-run source verification prompts, synthetic negative control, claim ledger, and acceptance criteria.",
+      "path": "templates/security-copilot/source-verification-promptbook.md",
+      "solution": "security-copilot"
+    },
+    {
+      "id": "cc-review-appeal-workflow",
+      "name": "Communication review and appeal workflow",
+      "description": "Contextual review, second review, organizational reconsideration, approved actions, and correction trail.",
+      "path": "templates/communication-compliance/review-and-appeal.md",
+      "solution": "communication-compliance"
+    },
+    {
+      "id": "compliance-control-evidence-matrix",
+      "name": "Control evidence matrix",
+      "description": "Synthetic customer, Microsoft, and shared-control rows with evidence, test, exception, and approval fields.",
+      "path": "templates/compliance-manager/control-evidence-matrix.csv",
+      "solution": "compliance-manager"
+    },
+    {
+      "id": "lifecycle-retention-schedule",
+      "name": "Retention and disposition schedule",
+      "description": "Synthetic workload, clock, duration, authority, record status, hold, and approval design rows.",
+      "path": "templates/lifecycle-records/retention-disposition-schedule.csv",
+      "solution": "lifecycle-records"
+    },
+    {
+      "id": "records-disposition-approval",
+      "name": "Records disposition approval packet",
+      "description": "Eligibility, hold clearance, exact batch review, irreversible-risk approval, and proof reconciliation.",
+      "path": "templates/lifecycle-records/disposition-approval.md",
+      "solution": "lifecycle-records"
+    },
+    {
+      "id": "ediscovery-case-custody",
+      "name": "eDiscovery case and custody checklist",
+      "description": "Counsel authority, verified holds, versioned search, export approval, custody, and separate release gates.",
+      "path": "templates/ediscovery/case-and-custody-checklist.md",
+      "solution": "ediscovery"
+    },
+    {
+      "id": "audit-timeline-report",
+      "name": "Audit timeline and coverage report",
+      "description": "Coverage and query ledgers, synthetic UTC timeline, claim uncertainty, and completeness acceptance checks.",
+      "path": "templates/audit/timeline-and-coverage-report.md",
+      "solution": "audit"
+    }
+  ]
+}

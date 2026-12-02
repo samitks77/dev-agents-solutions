@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "documentType": "sensitivity-label-taxonomy-design",
+  "isDeploymentPayload": false,
+  "exampleOnly": true,
+  "approvalStatus": "not-approved",
+  "instructions": [
+    "Use this as a design worksheet, not as a Microsoft Graph, PowerShell, or portal import payload.",
+    "Replace synthetic examples only in an organization-approved private copy.",
+    "Verify actual label identifiers, hierarchy, workload and client support, licensing, and permissions before any change.",
+    "Creating a label, publishing it, applying it, and encrypting content are separate decisions.",
+    "A container label does not imply per-file encryption; retention labels are separate.",
+    "No encryption, mandatory labeling, auto-labeling, or broad publication is authorized by this document."
+  ],
+  "designOwners": {
+    "classification": "data-owner-role",
+    "protection": "information-protection-owner-role",
+    "privacyReview": "privacy-reviewer-role",
+    "changeApprovalReference": "not-approved"
+  },
+  "labels": [
+    {
+      "designId": "public",
+      "displayName": "Public",
+      "tooltip": "Approved for public release; do not use for unpublished material.",
+      "sensitivityOrder": 10,
+      "proposedScope": ["files", "emails"],
+      "syntheticExample": "A previously approved public product fact sheet with invented details.",
+      "classificationMethod": "owner-confirmed public-release approval",
+      "protectionIntent": {
+        "visualMarking": "Public, if useful in supported clients",
+        "encryption": "not-proposed",
+        "recipientRights": "no new rights configured"
+      },
+      "publicationIntent": {
+        "audienceAlias": "synthetic-label-pilot",
+        "defaultLabel": false,
+        "mandatoryLabeling": false,
+        "approvalStatus": "not-approved"
+      },
+      "acceptance": ["Public release has an owner approval reference.", "Label is visible only to the approved pilot audience during testing."]
+    },
+    {
+      "designId": "internal",
+      "displayName": "Internal",
+      "tooltip": "Routine internal work not approved for public sharing.",
+      "sensitivityOrder": 20,
+      "proposedScope": ["files", "emails"],
+      "syntheticExample": "An invented meeting agenda containing no personal or customer information.",
+      "classificationMethod": "user judgment against an approved classification policy",
+      "protectionIntent": {
+        "visualMarking": "Internal in supported clients, subject to readability testing",
+        "encryption": "not-proposed",
+        "recipientRights": "label alone must not be described as an access control"
+      },
+      "publicationIntent": {
+        "audienceAlias": "synthetic-label-pilot",
+        "defaultLabel": false,
+        "mandatoryLabeling": false,
+        "approvalStatus": "not-approved"
+      },
+      "acceptance": ["Users distinguish Internal from Confidential using synthetic examples.", "Existing sharing permissions are reviewed separately."]
+    },
+    {
+      "designId": "confidential",
+      "displayName": "Confidential",
+      "tooltip": "Sensitive business information; share only with the approved audience.",
+      "sensitivityOrder": 30,
+      "proposedScope": ["files", "emails"],
+      "syntheticExample": "An invented project design brief with the test token SYNTH-PROJECT-ORCHID.",
+      "classificationMethod": "owner judgment; any SIT or trainable-classifier mapping needs a separate tested design",
+      "protectionIntent": {
+        "visualMarking": "Confidential, subject to accessibility and client tests",
+        "encryption": "proposal-only; no encryption configured",
+        "recipientRights": "owner must specify exact internal and external rights before approval",
+        "recovery": "authorized rights-recovery process must be validated before pilot encryption"
+      },
+      "publicationIntent": {
+        "audienceAlias": "synthetic-label-pilot",
+        "defaultLabel": false,
+        "mandatoryLabeling": false,
+        "approvalStatus": "not-approved"
+      },
+      "acceptance": ["Authorized and unauthorized recipient tests are defined.", "External collaboration and recovery tests pass before any protection rollout.", "Unpublishing is not represented as removing existing encryption."]
+    }
+  ],
+  "containerLabelDecision": "out-of-scope; design separately if required",
+  "retentionDecision": "out-of-scope; use the approved lifecycle and records schedule",
+  "source": "https://learn.microsoft.com/en-us/purview/get-started-with-sensitivity-labels"
+}

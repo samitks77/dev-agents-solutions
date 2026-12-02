@@ -1,0 +1,66 @@
+{
+  "name": "dsecops-squad-starter-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A human-directed Microsoft Purview data security and compliance AI team for GitHub Copilot.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samitks77/dev-agents-solutions.git",
+    "directory": "solutions/dsecops-squad"
+  },
+  "homepage": "https://github.com/samitks77/dev-agents-solutions/tree/main/solutions/dsecops-squad",
+  "bin": {
+    "dsecops-squad": "cli/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate.js",
+    "check": "npm run validate && npm test",
+    "doctor": "node cli/index.js doctor",
+    "start": "node cli/index.js --help"
+  },
+  "files": [
+    "cli/",
+    "lib/",
+    "scripts/",
+    "test/",
+    "docs/",
+    "personas/",
+    "templates/",
+    "assets/",
+    ".github/",
+    ".squad/team.md",
+    ".squad/routing.md",
+    ".squad/ceremonies.md",
+    ".squad/skills.json",
+    ".squad/decisions.md",
+    ".squad/agents/*/charter.md",
+    ".gitattributes",
+    ".gitignore",
+    "catalog.json",
+    "*schema.json",
+    "npm-shrinkwrap.json",
+    "install.ps1",
+    "install.sh",
+    "dsecops-squad.cmd",
+    "dsecops-squad.sh",
+    "README.md",
+    "SKILLS_CATALOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "NOTICE"
+  ],
+  "keywords": [
+    "purview",
+    "data-security",
+    "data-compliance",
+    "dlp",
+    "dspm",
+    "copilot",
+    "squad"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "policyName": "DSecOps-Synthetic-Exchange-Pilot",
+  "exchangeLocations": [
+    "approved-pilot@example.invalid"
+  ],
+  "sensitiveInformationType": "U.S. Social Security Number (SSN)"
+}
