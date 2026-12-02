@@ -6,13 +6,19 @@ on:
     paths:
       - "solutions/dsecops-squad/**"
       - ".github/workflows/dsecops-squad-quality.yml"
+      - ".github/workflows/dsecops-squad-release.yml"
   pull_request:
     paths:
       - "solutions/dsecops-squad/**"
       - ".github/workflows/dsecops-squad-quality.yml"
+      - ".github/workflows/dsecops-squad-release.yml"
 
 permissions:
   contents: read
+
+concurrency:
+  group: dsecops-squad-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   check:

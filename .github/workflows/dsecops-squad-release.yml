@@ -26,6 +26,7 @@ jobs:
       - run: npm run check
       - run: npm pack --pack-destination "$RUNNER_TEMP"
       - name: Create standalone solution archive
+        working-directory: .
         run: git archive --format=zip --output="${RUNNER_TEMP}/${GITHUB_REF_NAME}.zip" "${GITHUB_SHA}:solutions/dsecops-squad"
       - name: Publish solution release
         env:
