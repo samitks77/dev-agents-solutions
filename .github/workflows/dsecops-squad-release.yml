@@ -1,0 +1,41 @@
+name: dsecops-squad-release
+
+on:
+  push:
+    tags: ["dsecops-squad-v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: solutions/dsecops-squad
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check solution release version
+        run: node -e "if (process.env.GITHUB_REF_NAME !== 'dsecops-squad-v' + require('./package.json').version) throw new Error('Tag must match solution package version')"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run check
+      - run: npm pack --pack-destination "$RUNNER_TEMP"
+      - name: Create standalone solution archive
+        run: git archive --format=zip --output="${RUNNER_TEMP}/${GITHUB_REF_NAME}.zip" "${GITHUB_SHA}:solutions/dsecops-squad"
+      - name: Publish solution release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          gh release create "$GITHUB_REF_NAME" \
+            "${RUNNER_TEMP}/dsecops-squad-starter-kit-${version}.tgz" \
+            "${RUNNER_TEMP}/${GITHUB_REF_NAME}.zip" \
+            install.ps1 install.sh \
+            --verify-tag \
+            --title "DSecOps Squad v${version}" \
+            --notes "Microsoft Purview data security and compliance team. Extract the standalone source ZIP and follow docs/run-from-github.md, or use the solution source under solutions/dsecops-squad. No tenant is configured by installation."

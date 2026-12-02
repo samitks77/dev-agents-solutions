@@ -1,0 +1,11 @@
+DSecOps Squad is an independent community starter kit, not a Microsoft product.
+
+The repository-native team, persona, skills, and customer-context approach is
+inspired by gim-home/secops-squad-starter-kit and bradygaster/squad:
+https://github.com/gim-home/secops-squad-starter-kit
+https://github.com/bradygaster/squad
+
+This implementation is independently authored. Microsoft Purview, Microsoft
+Security Copilot, and GitHub Copilot are trademarks of their respective owners.
+Links to Microsoft documentation are references, not grants of endorsement,
+product access, licensing, or support.

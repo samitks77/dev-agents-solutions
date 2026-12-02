@@ -1,0 +1,22 @@
+# DSecOps Squad: customer context and evidence must stay local.
+node_modules/
+.purview/
+dsecops-squad.config.json
+.squad/log/
+.squad/orchestration-log/
+.squad/decisions/inbox/
+.squad/agents/*/history.md
+evidence/
+exports/
+reports/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db

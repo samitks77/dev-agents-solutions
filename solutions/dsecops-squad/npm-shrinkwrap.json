@@ -1,0 +1,19 @@
+{
+  "name": "dsecops-squad-starter-kit",
+  "version": "0.1.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "dsecops-squad-starter-kit",
+      "version": "0.1.0",
+      "license": "MIT",
+      "bin": {
+        "dsecops-squad": "cli/index.js"
+      },
+      "engines": {
+        "node": ">=22"
+      }
+    }
+  }
+}
