@@ -16,7 +16,7 @@ const BIN = path.join(ROOT, "cli", "index.js");
 const TENANT = "11111111-2222-4333-8444-555555555555";
 
 function scratch(t) {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "dsecops-test-"));
+  const directory = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()), "dsecops-test-"));
   t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
   return directory;
 }

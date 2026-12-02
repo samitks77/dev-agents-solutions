@@ -10,7 +10,7 @@ const { spawnSync } = require("node:child_process");
 const ROOT = path.resolve(__dirname, "..");
 
 test("the real npm tarball installs and scaffolds a complete portable project", { timeout: 180000 }, (t) => {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), "dsecops-pack-"));
+  const directory = fs.mkdtempSync(path.join(fs.realpathSync(os.tmpdir()), "dsecops-pack-"));
   t.after(() => fs.rmSync(directory, { recursive: true, force: true }));
   const source = path.join(directory, "source");
   fs.cpSync(ROOT, source, {

@@ -1,6 +1,9 @@
 #Requires -Version 7.4
 [CmdletBinding()]
-param([Parameter(Mandatory)][string]$SourceRoot)
+param(
+    [Parameter(Mandatory)][string]$SourceRoot,
+    [Parameter(Mandatory)][string]$TemporaryRoot
+)
 $ErrorActionPreference = 'Stop'
 
 function Assert-True {
@@ -28,7 +31,7 @@ foreach ($file in $scripts) {
     Assert-True ($errors.Count -eq 0) ("PowerShell parse errors in " + $file.Name + ': ' + ($errors.Message -join '; '))
 }
 
-$temporary = Join-Path ([System.IO.Path]::GetTempPath()) ('dsecops-ps-' + [guid]::NewGuid().ToString('N'))
+$temporary = Join-Path $TemporaryRoot ('dsecops-ps-' + [guid]::NewGuid().ToString('N'))
 [System.IO.Directory]::CreateDirectory((Join-Path $temporary '.purview')) | Out-Null
 $environmentPath = Join-Path (Join-Path $temporary '.purview') 'environment.json'
 $configPath = Join-Path $temporary 'pilot.json'
